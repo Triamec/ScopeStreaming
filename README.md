@@ -2,6 +2,9 @@
 
 [![TAM - API](https://img.shields.io/static/v1?label=TAM&message=API&color=b51839)](https://www.triamec.com/en/tam-api.html)
 
+> [!NOTE]
+> We have deprecated the [Triamec.Tam.UI NuGet](https://www.nuget.org/packages/Triamec.Tam.UI), so the APIs used in this sample code are no longer accessible with new releases. Contact support if you are about to modernize your application and need to process scope streaming files.
+
 Process `.TAMpbf` files produced with the *TAM System Explorer* *Scope* according to [application note AN132 TAM System Explorer Data Export and Import](https://www.triamec.com/en/documents.html).
 
 This sample can be taken as a template to start with. Without modification, the output just looks like this:
